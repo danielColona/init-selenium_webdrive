@@ -1,0 +1,24 @@
+{
+  "name": "init-selenium_webdrive",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/danielColona/init-selenium_webdrive#readme",
+  "bugs": {
+    "url": "https://github.com/danielColona/init-selenium_webdrive/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielColona/init-selenium_webdrive.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mocha": "^11.7.6",
+    "selenium-webdriver": "^4.44.0"
+  }
+}
